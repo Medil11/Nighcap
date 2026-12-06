@@ -1,0 +1,10 @@
+# If the narrator says a name wrong, spell it the way it sounds:
+# Name=How it sounds
+Wembanyama=Wem-ban-yama
+Gilgeous-Alexander=Gil-jus Alexander
+Antetokounmpo=Ante-toe-koon-mpo
+Jokic=Yokitch
+Doncic=Don-chitch
+Celtics=Seltics
+Tatum=Taytum
+Ja Morant=Jah Mo-rant

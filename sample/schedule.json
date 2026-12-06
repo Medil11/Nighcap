@@ -1,0 +1,62 @@
+{
+ "leagueSchedule": {
+  "gameDates": [
+   {
+    "gameDate": "12/04/2026 00:00:00",
+    "games": [
+     {
+      "gameId": "0062600001",
+      "gameLabel": "Emirates NBA Cup",
+      "gameSubLabel": "Quarterfinal",
+      "awayTeam": {
+       "teamTricode": "PHI"
+      },
+      "homeTeam": {
+       "teamTricode": "ATL"
+      }
+     },
+     {
+      "gameId": "0062600004",
+      "gameLabel": "Emirates NBA Cup",
+      "gameSubLabel": "Quarterfinal",
+      "awayTeam": {
+       "teamTricode": "SAS"
+      },
+      "homeTeam": {
+       "teamTricode": "DAL"
+      }
+     }
+    ]
+   },
+   {
+    "gameDate": "12/05/2026 00:00:00",
+    "games": [
+     {
+      "gameId": "0062600002",
+      "gameLabel": "Emirates NBA Cup",
+      "gameSubLabel": "Quarterfinal",
+      "awayTeam": {
+       "teamTricode": "BOS"
+      },
+      "homeTeam": {
+       "teamTricode": "DET"
+      },
+      "gameDateTimeEst": "2026-12-05T19:30:00Z"
+     },
+     {
+      "gameId": "0062600003",
+      "gameLabel": "Emirates NBA Cup",
+      "gameSubLabel": "Quarterfinal",
+      "awayTeam": {
+       "teamTricode": "MEM"
+      },
+      "homeTeam": {
+       "teamTricode": "POR"
+      },
+      "gameDateTimeEst": "2026-12-05T22:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

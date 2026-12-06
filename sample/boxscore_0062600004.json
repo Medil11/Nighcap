@@ -1,0 +1,224 @@
+{
+ "game": {
+  "gameId": "0062600004",
+  "gameStatus": 3,
+  "awayTeam": {
+   "teamTricode": "SAS",
+   "teamCity": "San Antonio",
+   "teamName": "Spurs",
+   "score": 129,
+   "periods": [
+    {
+     "period": 1,
+     "score": 34
+    },
+    {
+     "period": 2,
+     "score": 29
+    },
+    {
+     "period": 3,
+     "score": 37
+    },
+    {
+     "period": 4,
+     "score": 29
+    }
+   ],
+   "statistics": {
+    "biggestLead": 17
+   },
+   "players": [
+    {
+     "firstName": "Victor",
+     "familyName": "Wembanyama",
+     "name": "Victor Wembanyama",
+     "played": "1",
+     "statistics": {
+      "points": 40,
+      "reboundsTotal": 6,
+      "assists": 2,
+      "steals": 1,
+      "blocks": 2,
+      "fieldGoalsMade": 13,
+      "fieldGoalsAttempted": 21,
+      "threePointersMade": 3,
+      "threePointersAttempted": 7,
+      "freeThrowsMade": 11,
+      "freeThrowsAttempted": 13,
+      "plusMinusPoints": 17
+     }
+    },
+    {
+     "firstName": "Dylan",
+     "familyName": "Harper",
+     "name": "Dylan Harper",
+     "played": "1",
+     "statistics": {
+      "points": 31,
+      "reboundsTotal": 3,
+      "assists": 4,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 13,
+      "fieldGoalsAttempted": 22,
+      "threePointersMade": 2,
+      "threePointersAttempted": 6,
+      "freeThrowsMade": 3,
+      "freeThrowsAttempted": 3,
+      "plusMinusPoints": 0
+     }
+    },
+    {
+     "firstName": "De'Aaron",
+     "familyName": "Fox",
+     "name": "De'Aaron Fox",
+     "played": "1",
+     "statistics": {
+      "points": 19,
+      "reboundsTotal": 10,
+      "assists": 13,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 6,
+      "fieldGoalsAttempted": 11,
+      "threePointersMade": 1,
+      "threePointersAttempted": 4,
+      "freeThrowsMade": 6,
+      "freeThrowsAttempted": 8,
+      "plusMinusPoints": 6
+     }
+    },
+    {
+     "firstName": "Stephon",
+     "familyName": "Castle",
+     "name": "Stephon Castle",
+     "played": "1",
+     "statistics": {
+      "points": 14,
+      "reboundsTotal": 9,
+      "assists": 4,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 4,
+      "fieldGoalsAttempted": 10,
+      "threePointersMade": 3,
+      "threePointersAttempted": 4,
+      "freeThrowsMade": 3,
+      "freeThrowsAttempted": 6,
+      "plusMinusPoints": 4
+     }
+    }
+   ]
+  },
+  "homeTeam": {
+   "teamTricode": "DAL",
+   "teamCity": "Dallas",
+   "teamName": "Mavericks",
+   "score": 122,
+   "periods": [
+    {
+     "period": 1,
+     "score": 33
+    },
+    {
+     "period": 2,
+     "score": 15
+    },
+    {
+     "period": 3,
+     "score": 38
+    },
+    {
+     "period": 4,
+     "score": 36
+    }
+   ],
+   "statistics": {
+    "biggestLead": 3
+   },
+   "players": [
+    {
+     "firstName": "Cooper",
+     "familyName": "Flagg",
+     "name": "Cooper Flagg",
+     "played": "1",
+     "statistics": {
+      "points": 38,
+      "reboundsTotal": 7,
+      "assists": 8,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 13,
+      "fieldGoalsAttempted": 25,
+      "threePointersMade": 2,
+      "threePointersAttempted": 7,
+      "freeThrowsMade": 10,
+      "freeThrowsAttempted": 10,
+      "plusMinusPoints": 3
+     }
+    },
+    {
+     "firstName": "Daniel",
+     "familyName": "Gafford",
+     "name": "Daniel Gafford",
+     "played": "1",
+     "statistics": {
+      "points": 32,
+      "reboundsTotal": 11,
+      "assists": 5,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 12,
+      "fieldGoalsAttempted": 17,
+      "threePointersMade": 3,
+      "threePointersAttempted": 3,
+      "freeThrowsMade": 5,
+      "freeThrowsAttempted": 8,
+      "plusMinusPoints": -12
+     }
+    },
+    {
+     "firstName": "P.J.",
+     "familyName": "Washington",
+     "name": "P.J. Washington",
+     "played": "1",
+     "statistics": {
+      "points": 18,
+      "reboundsTotal": 8,
+      "assists": 2,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 7,
+      "fieldGoalsAttempted": 12,
+      "threePointersMade": 4,
+      "threePointersAttempted": 9,
+      "freeThrowsMade": 0,
+      "freeThrowsAttempted": 0,
+      "plusMinusPoints": -9
+     }
+    },
+    {
+     "firstName": "Kyrie",
+     "familyName": "Irving",
+     "name": "Kyrie Irving",
+     "played": "1",
+     "statistics": {
+      "points": 16,
+      "reboundsTotal": 4,
+      "assists": 8,
+      "steals": 0,
+      "blocks": 0,
+      "fieldGoalsMade": 6,
+      "fieldGoalsAttempted": 19,
+      "threePointersMade": 2,
+      "threePointersAttempted": 10,
+      "freeThrowsMade": 2,
+      "freeThrowsAttempted": 2,
+      "plusMinusPoints": -6
+     }
+    }
+   ]
+  }
+ }
+}

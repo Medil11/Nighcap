@@ -1,0 +1,6 @@
+pillow
+numpy
+soundfile
+kokoro-onnx
+tzdata
+rapidocr_onnxruntime==1.2.3

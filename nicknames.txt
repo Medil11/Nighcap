@@ -1,0 +1,5 @@
+# How the narrator and subtitles call a player (the stat card keeps the full name)
+# Full name=Nickname
+Victor Wembanyama=Wemby
+Shai Gilgeous-Alexander=SGA
+Giannis Antetokounmpo=Giannis

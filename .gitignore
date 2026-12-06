@@ -1,0 +1,12 @@
+# your screen recordings (NBA footage: never publish)
+recordings/
+*.mp4
+*.mov
+*.mkv
+# downloaded voice model (~330 MB, fetched on first run)
+models/
+# working files and results
+cache/
+output/
+__pycache__/
+*.pyc
